@@ -1,0 +1,22 @@
+# Sanal ortam ve önbellek
+.venv/
+__pycache__/
+*.pyc
+
+# Veri seti ve modeller (kişisel yüz görüntüleri, büyük dosyalar)
+veri/
+*.task
+*.safetensors
+*.onnx
+
+# Ders belgeleri (öneri formu vb.)
+*.pdf
+
+# Gönüllü verisi (ses kayıtları, tarifler) - kişisel veri
+deney/
+
+# Üretilen eşkaller ve işlem günlüğü (delil kaydı; gerekirse sonra eklenir)
+sonuclar/eskaller/
+sonuclar/islem_gunlugu.jsonl
+
+*.docx
