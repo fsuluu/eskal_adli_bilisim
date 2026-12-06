@@ -1,6 +1,5 @@
 # PROJE: Tanığın sözlü tarifinden eşkal üretimi ve ölçüme dayalı şüpheli eşleştirme
-Adli Bilişim dersi, bireysel proje (Fatma Sulu, 231118032). Toplam 4 hafta. NVIDIA GPU var. Windows.
-Ayrıntılar için klasördeki proje öneri formu PDF'ini oku.
+Adli Bilişim dersi, bireysel proje
 
 ## Sistem akışı
 1. Tanık, kendisine 10 sn gösterilen bir yüzü 5 dk sonra Türkçe ve sesli tarif eder.
@@ -22,7 +21,7 @@ Ayrıntılar için klasördeki proje öneri formu PDF'ini oku.
    (zaman, metin, özellikler, komut, seed, iki yöntemin ilk 3'ü ve skorları).
 8. Hiçbir API (OpenAI, Gemini vb.) kullanılmayacak; her şey yerel.
 
-## Hedefler (öneri formuyla aynı)
+## Hedefler
 - H1 (Hafta 1): Veri tabanı: 102 kişinin en az 10 yüz özelliğini ölçüp üç seviyeye ayırmak.
 - H2 (Hafta 2): Eşkal üretimi + tanık düzeltmesi. Ölçüt: eşkalden ölçülen seviyeler tarifle ≥ %70 aynı.
 - H3 (Hafta 3): Şüpheli belirleme: ilk 3 aday, skor, gerekçe, eşik uyarısı; Streamlit arayüzü.
@@ -41,17 +40,4 @@ veri/london/, veri/notr/, kod/, deney/kayitlar/, sonuclar/, sonuclar/eskaller/
 - Yorumlar Türkçe, değişken adları ASCII (kas_kal, burun_gen). Her adım ayrı .py dosyası.
 - Her adımdan sonra çıktıyı göster ve onayımı bekle. Dosya formatını/adını varsayma, önce kontrol et.
 - Python 3.11 kullan (sanal ortam: .venv). Rastgelelikte sabit seed.
-
-## İLK İŞ
-1. Bu metni projenin CLAUDE.md dosyası olarak kaydet.
-2. BU HAFTA SADECE H1'i yap:
-   a) .venv oluştur, gerekli paketleri kur (numpy, pandas, opencv-python, mediapipe, matplotlib).
-   b) neutral_front.zip'i veri/notr/'a aç, 102 fotoğraf olduğunu kontrol et.
-   c) MediaPipe ile 102 fotoğrafta noktaları bul; bulunamayanları listele.
-      Bir fotoğrafa noktaları numaralı çiz → sonuclar/nokta_haritasi.png.
-   d) Hangi noktaların hangi özelliği ölçeceğini benimle birlikte belirle (kaş kalınlığı, burun genişliği,
-      göz büyüklüğü, gözler arası mesafe, dudak kalınlığı, ağız genişliği, yüz şekli, burun uzunluğu,
-      kaş koyuluğu, sakal...). Oranları göz bebekleri arası mesafeye bölerek normalize et.
-   e) 102 kişiyi ölç, her özelliği veritabanı dağılımına göre 0/1/2'ye ayır (eşikleri kaydet),
-      sonuclar/ozellikler.csv ve her özelliğin histogramını oluştur.
-   f) Sonunda bu haftaki işlerin kısa bir özetini ver (ilerleme raporuna yazacağım).
+- 
