@@ -36,8 +36,3 @@ veri/london/london_faces_info.csv: yaş, cinsiyet. Tanığa veritabanındaki ayn
 ## Klasörler
 veri/london/, veri/notr/, kod/, deney/kayitlar/, sonuclar/, sonuclar/eskaller/
 
-## Çalışma kuralları
-- Yorumlar Türkçe, değişken adları ASCII (kas_kal, burun_gen). Her adım ayrı .py dosyası.
-- Her adımdan sonra çıktıyı göster ve onayımı bekle. Dosya formatını/adını varsayma, önce kontrol et.
-- Python 3.11 kullan (sanal ortam: .venv). Rastgelelikte sabit seed.
-- 
